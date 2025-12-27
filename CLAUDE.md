@@ -9,7 +9,14 @@ This is a **planning template** for projects using the SpecKit workflow. It cont
 - SVG wireframes with interactive viewer
 - Project constitution template
 
-**Implementation happens in a separate codebase** (fork [ScriptHammer.com](https://scripthammer.com) for a ready-to-use foundation).
+## Quick Workflow
+
+```bash
+/speckit.constitution   # Define project vision
+/speckit.specify        # Create feature specs
+```
+
+Then generate wireframes from your specs.
 
 ## Repository Structure
 
@@ -24,51 +31,31 @@ specs/
 └── example-feature.md          # Feature specification template
 ```
 
-## SpecKit Workflow
+## Generating Wireframes
 
-This repo uses SpecKit for structured feature planning:
+When a user has specs, help them create SVG wireframes:
 
-```bash
-# Install/update SpecKit
-./specify
+1. Read the spec to understand the feature
+2. Reference `docs/design/wireframes/06-component-library.svg` for UI patterns
+3. Create SVG wireframes following the established style
+4. Save to `docs/design/wireframes/[feature-folder]/`
+5. Update `index.html` navigation
 
-# Planning workflow
-/speckit.constitution   # Define project vision
-/speckit.specify        # Create feature specification
-/speckit.clarify        # Clarify requirements
-/speckit.plan           # Design implementation approach
-/speckit.tasks          # Generate task list
-/speckit.analyze        # Review spec quality
-```
+## Implementation Options
 
-## Key Context
+When users are ready to build:
 
-- **Purpose**: Planning before implementation
-- **Output**: Specs + wireframes that become LLM context
-- **Implementation base**: [ScriptHammer.com](https://scripthammer.com) template
-- **Tech stack** (for ScriptHammer): Next.js 15, React 19, Supabase, Tailwind
+**Option A**: Fork [ScriptHammer.com](https://scripthammer.com) - provides Next.js 15, React 19, Supabase, Tailwind foundation
 
-## Workflow Tips
+**Option B**: Stay in FirstFrame - use full SpecKit workflow (`/speckit.plan`, `/speckit.tasks`, `/speckit.implement`)
 
-### Starting a New Project
-1. Fork this repo
-2. Run `/speckit.constitution` to define vision
-3. Create feature specs with `/speckit.specify`
-4. Add wireframes to `docs/design/wireframes/`
-5. Use specs + wireframes as context for implementation
+## SpecKit Commands
 
-### Wireframe Conventions
-- Use SVG format for scalability
-- Include annotation boxes for developer notes
-- Follow the component library patterns in `06-component-library.svg`
-
-### Spec Conventions
-- One file per feature
-- Include user stories with acceptance criteria
-- Reference wireframes by path
-- Keep technical notes for implementers
-
-## Related Resources
-
-- [ScriptHammer.com](https://scripthammer.com) - Implementation template
-- [SpecKit](https://github.com/speckit) - Specification workflow tools
+| Command | Purpose |
+|---------|---------|
+| `/speckit.constitution` | Define project vision |
+| `/speckit.specify` | Create feature specs |
+| `/speckit.clarify` | Refine requirements |
+| `/speckit.plan` | Design implementation |
+| `/speckit.tasks` | Generate task list |
+| `/speckit.analyze` | Review spec quality |

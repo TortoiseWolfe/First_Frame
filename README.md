@@ -4,6 +4,10 @@
 
 **See your project clearly from the first frame.** Plan features with specs and wireframes before writing code.
 
+## [View Example Wireframes](https://tortoisewolfe.github.io/First-Frame/design/wireframes/)
+
+Interactive wireframe viewer demonstrating the template structure.
+
 ## What is FirstFrame?
 
 FirstFrame is a planning-first development template. It helps you:
@@ -15,10 +19,6 @@ FirstFrame is a planning-first development template. It helps you:
 
 The specs and wireframes you create become excellent context for AI-assisted development.
 
-## [View Example Wireframes](https://tortoisewolfe.github.io/First-Frame/design/wireframes/)
-
-Interactive wireframe viewer showing the template structure.
-
 ## Quick Start
 
 ```bash
@@ -29,22 +29,17 @@ Interactive wireframe viewer showing the template structure.
 
 # 3. Create feature specifications
 /speckit.specify
-
-# 4. Plan implementation
-/speckit.plan
-
-# 5. Generate tasks
-/speckit.tasks
 ```
 
-## Workflow
+That's it! Your specs become the foundation for everything else.
 
-```
-Constitution → Specs → Wireframes → LLM Context → Code
-     ↓           ↓          ↓            ↓          ↓
-  Vision     Features    Visuals     Rich AI    Implementation
-                                     Prompts    (ScriptHammer)
-```
+## Creating Wireframes from Specs
+
+Once you have specs, ask Claude to generate SVG wireframes:
+
+> "Based on my spec for [feature], create an SVG wireframe showing the [list view / form / dashboard]. Follow the patterns in `06-component-library.svg`."
+
+Save wireframes to `docs/design/wireframes/` and add navigation links to `index.html`.
 
 ## Structure
 
@@ -60,16 +55,15 @@ FirstFrame/
 └── CLAUDE.md                      # AI assistant guidance
 ```
 
-## Implementation
+## Moving to Implementation
 
-Once planning is complete, use [ScriptHammer.com](https://scripthammer.com) as your implementation base:
+When you're ready to build, you have options:
 
-- Next.js 15 + React 19
-- Supabase (auth, database, storage)
-- Tailwind CSS + shadcn/ui
-- Docker-first development
+**Option A: Fork ScriptHammer**
+[ScriptHammer.com](https://scripthammer.com) provides a ready-to-use foundation (Next.js 15, React 19, Supabase, Tailwind). Your FirstFrame specs and wireframes become rich context for implementation.
 
-Your FirstFrame specs and wireframes provide the context. ScriptHammer provides the code foundation.
+**Option B: Stay in FirstFrame**
+Continue using this repo with SpecKit's full workflow (`/speckit.plan`, `/speckit.tasks`, `/speckit.implement`). Your specs and wireframes guide development right here.
 
 ## SpecKit Commands
 
