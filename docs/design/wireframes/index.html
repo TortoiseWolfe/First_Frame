@@ -339,7 +339,7 @@
         </button>
         <div class="zoom-controls">
           <button id="zoom-out" aria-label="Zoom out">&minus;</button>
-          <span id="zoom-display" class="zoom-display" title="Click to reset">85%</span>
+          <span id="zoom-display" class="zoom-display" title="Click to reset">100%</span>
           <button id="zoom-in" aria-label="Zoom in">+</button>
         </div>
       </div>
@@ -365,7 +365,7 @@
     ];
 
     let currentIndex = 0;
-    let zoom = 0.85;
+    let zoom = 1;
     let panX = 0;
     let panY = 0;
     const ZOOM_STEP = 0.15;
@@ -414,11 +414,11 @@
       const wf = wireframes[currentIndex];
 
       // Reset zoom and pan when changing wireframes
-      zoom = 0.85;
+      zoom = 1;
       panX = 0;
       panY = 0;
       updateTransform();
-      zoomDisplay.textContent = '85%';
+      zoomDisplay.textContent = '100%';
       zoomInBtn.disabled = false;
       zoomOutBtn.disabled = zoom <= ZOOM_MIN;
 
@@ -501,11 +501,11 @@
     zoomOutBtn.addEventListener('click', () => setZoom(zoom - ZOOM_STEP));
     zoomDisplay.addEventListener('click', () => {
       // Reset zoom and pan
-      zoom = 0.85;
+      zoom = 1;
       panX = 0;
       panY = 0;
       updateTransform();
-      zoomDisplay.textContent = '85%';
+      zoomDisplay.textContent = '100%';
       zoomInBtn.disabled = false;
       zoomOutBtn.disabled = zoom <= ZOOM_MIN;
     });
