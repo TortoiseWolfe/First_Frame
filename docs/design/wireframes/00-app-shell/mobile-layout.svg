@@ -72,8 +72,8 @@
 
     <!-- Company Cards -->
     <rect x="15" y="220" width="345" height="90" rx="8" class="fill-white"/>
-    <text x="30" y="248" class="heading">Life Care Centers</text>
-    <text x="30" y="268" class="text-sm">123 Main St, Cleveland TN</text>
+    <text x="30" y="248" class="heading">Acme Corporation</text>
+    <text x="30" y="268" class="text-sm">123 Main St, Anytown</text>
     <rect x="30" y="280" width="50" height="20" rx="4" fill="#dcfce7" stroke="#22c55e"/>
     <text x="55" y="294" text-anchor="middle" class="text-sm">2.1 mi</text>
     <rect x="90" y="280" width="60" height="20" rx="10" fill="#dbeafe" stroke="#3b82f6"/>

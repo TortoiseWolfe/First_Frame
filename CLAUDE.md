@@ -1,28 +1,27 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to Claude Code (claude.ai/code) when working with this repository.
 
 ## Repository Purpose
 
-This is a **specifications repository** for SpokeToWork, a bicycle-based job hunting app for Cleveland, Tennessee. It contains planning artifacts, not implementation code.
+This is a **planning template** for projects using the SpecKit workflow. It contains:
+- Feature specifications
+- SVG wireframes with interactive viewer
+- Project constitution template
 
-**Implementation happens in a separate ScriptHammer.com fork.**
+**Implementation happens in a separate codebase** (fork [ScriptHammer.com](https://scripthammer.com) for a ready-to-use foundation).
 
 ## Repository Structure
 
 ```
 docs/
-├── full-constitution-prp.md    # Product vision, scope, success criteria
-├── research/                   # Cleveland employers, e-bike dealers
+├── constitution-template.md    # Project vision template
+├── research/                   # Market & user research placeholder
 └── design/
-    └── wireframes/             # Interactive UI designs (GitHub Pages)
+    └── wireframes/             # Interactive SVG wireframe viewer
 
 specs/
-├── 001-company-tracking.md     # Track employers, geocoding, status
-├── 002-home-location.md        # User home address for distances
-├── 003-shared-registry.md      # Community employer directory
-├── 004-route-planning.md       # Bicycle routes between companies
-└── 005-employer-features.md    # Job postings, applicant management
+└── example-feature.md          # Feature specification template
 ```
 
 ## SpecKit Workflow
@@ -30,46 +29,46 @@ specs/
 This repo uses SpecKit for structured feature planning:
 
 ```bash
-# Install/update SpecKit (Docker required)
+# Install/update SpecKit
 ./specify
 
-# Feature workflow
-/speckit.specify    # Create feature specification
-/speckit.clarify    # Clarify requirements
-/speckit.plan       # Design implementation approach
-/speckit.tasks      # Generate task list
+# Planning workflow
+/speckit.constitution   # Define project vision
+/speckit.specify        # Create feature specification
+/speckit.clarify        # Clarify requirements
+/speckit.plan           # Design implementation approach
+/speckit.tasks          # Generate task list
+/speckit.analyze        # Review spec quality
 ```
 
 ## Key Context
 
-- **Beta target**: End of January 2026
-- **Location focus**: Cleveland, Tennessee
-- **Tech stack** (for implementation repo): Next.js 15, React 19, Supabase, MapLibre GL
-- **Base template**: ScriptHammer.com (messaging, auth, components included)
+- **Purpose**: Planning before implementation
+- **Output**: Specs + wireframes that become LLM context
+- **Implementation base**: [ScriptHammer.com](https://scripthammer.com) template
+- **Tech stack** (for ScriptHammer): Next.js 15, React 19, Supabase, Tailwind
 
-## Related Repositories
+## Workflow Tips
 
-- **ScriptHammer.com** - Template to fork for implementation
-- **SpokeToWork** - Legacy prototype (28K lines) for domain reference
-- **SpokeToWork---Business-Development** - Pitch materials, funding
+### Starting a New Project
+1. Fork this repo
+2. Run `/speckit.constitution` to define vision
+3. Create feature specs with `/speckit.specify`
+4. Add wireframes to `docs/design/wireframes/`
+5. Use specs + wireframes as context for implementation
 
-## Conversation Starters
+### Wireframe Conventions
+- Use SVG format for scalability
+- Include annotation boxes for developer notes
+- Follow the component library patterns in `06-component-library.svg`
 
-Useful prompts for working on SpokeToWork:
+### Spec Conventions
+- One file per feature
+- Include user stories with acceptance criteria
+- Reference wireframes by path
+- Keep technical notes for implementers
 
-### Architecture
-- "What's the best approach for [feature] given the ScriptHammer template constraints?"
-- "Help me design the database schema for [feature]"
+## Related Resources
 
-### Mapping & Routes
-- "How should I integrate OpenRouteService for bicycle routing?"
-- "How do I calculate a bikeability score from route data?"
-- "Integrate the Cleveland GreenWay trail system into route planning"
-
-### Job Data
-- "How should I handle companies that don't have exact street addresses?"
-- "What's the best geocoding approach for Cleveland, TN addresses?"
-
-### User Validation
-- "What metrics should I track during beta testing?"
-- "Draft questions for user interviews with Cleveland job seekers"
+- [ScriptHammer.com](https://scripthammer.com) - Implementation template
+- [SpecKit](https://github.com/speckit) - Specification workflow tools

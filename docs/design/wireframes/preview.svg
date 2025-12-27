@@ -34,36 +34,36 @@
   </g>
 
   <!-- Title and description -->
-  <text x="700" y="150" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">SpokeToWork</text>
+  <text x="700" y="150" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">FirstFrame</text>
   <text x="700" y="200" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="#6366f1">Wireframes</text>
 
-  <text x="700" y="260" font-family="system-ui, sans-serif" font-size="20" fill="#9ca3af">Interactive UI designs for a bicycle-based</text>
-  <text x="700" y="290" font-family="system-ui, sans-serif" font-size="20" fill="#9ca3af">job hunting app</text>
+  <text x="700" y="260" font-family="system-ui, sans-serif" font-size="20" fill="#9ca3af">Project planning template with</text>
+  <text x="700" y="290" font-family="system-ui, sans-serif" font-size="20" fill="#9ca3af">SpecKit specs + interactive wireframes</text>
 
   <!-- Feature highlights -->
   <g transform="translate(700, 340)">
     <circle cx="8" cy="8" r="6" fill="#22c55e"/>
-    <text x="25" y="13" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">17 Screens</text>
+    <text x="25" y="13" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">Feature Specs</text>
 
     <circle cx="8" cy="40" r="6" fill="#3b82f6"/>
-    <text x="25" y="45" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">Company Tracking</text>
+    <text x="25" y="45" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">SVG Wireframes</text>
 
     <circle cx="8" cy="72" r="6" fill="#eab308"/>
-    <text x="25" y="77" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">Route Planning</text>
+    <text x="25" y="77" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">Component Library</text>
 
     <circle cx="200" cy="8" r="6" fill="#ef4444"/>
-    <text x="217" y="13" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">Employer Features</text>
+    <text x="217" y="13" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">LLM Context</text>
 
     <circle cx="200" cy="40" r="6" fill="#8b5cf6"/>
-    <text x="217" y="45" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">Component Library</text>
+    <text x="217" y="45" font-family="system-ui, sans-serif" font-size="16" fill="#e5e7eb">ScriptHammer Ready</text>
   </g>
 
-  <!-- Location badge -->
+  <!-- Tagline badge -->
   <g transform="translate(700, 480)">
-    <rect width="280" height="40" rx="20" fill="#1f2937" stroke="#374151"/>
-    <text x="140" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#9ca3af">Cleveland, Tennessee</text>
+    <rect width="340" height="40" rx="20" fill="#1f2937" stroke="#374151"/>
+    <text x="170" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#9ca3af">See your project clearly from the first frame</text>
   </g>
 
   <!-- GitHub icon hint -->
-  <text x="700" y="560" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">github.com/TortoiseWolfe/SpokeToWork-MVP</text>
+  <text x="700" y="560" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">github.com/TortoiseWolfe/First-Frame</text>
 </svg>

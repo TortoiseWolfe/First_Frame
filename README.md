@@ -1,67 +1,93 @@
-# SpokeToWork Planning
+# FirstFrame
 
-Planning repository for SpokeToWork - a bicycle-based job hunting app for Cleveland, Tennessee.
+> Project planning template with SpecKit specifications and interactive wireframe viewer.
 
-## [View Wireframes](https://tortoisewolfe.github.io/SpokeToWork-MVP/design/wireframes/)
+**See your project clearly from the first frame.** Plan features with specs and wireframes before writing code.
 
-Interactive UI designs for all SpokeToWork features - 17 screens covering company tracking, route planning, employer features, and more.
+## What is FirstFrame?
 
-## What This Repo Is
+FirstFrame is a planning-first development template. It helps you:
 
-This is a **planning repository**, not the actual codebase. It contains:
-- Product constitution and requirements
-- Feature specifications (via SpecKit)
-- Research materials (Cleveland employers, e-bike dealers)
+1. **Define** your project vision (constitution)
+2. **Specify** features with user stories and acceptance criteria
+3. **Visualize** UI with SVG wireframes
+4. **Feed** all this context to an LLM for implementation
 
-The actual SpokeToWork app will be built by forking the [ScriptHammer.com](https://scripthammer.com) template.
+The specs and wireframes you create become excellent context for AI-assisted development.
 
-## Quick Links
+## [View Example Wireframes](https://tortoisewolfe.github.io/First-Frame/design/wireframes/)
 
-- [Constitution](docs/full-constitution-prp.md) - Product vision, scope, success criteria
-- [Business Development](https://github.com/TortoiseWolfe/SpokeToWork---Business-Development) - Pitch materials, funding strategy
+Interactive wireframe viewer showing the template structure.
 
-## Timeline
+## Quick Start
 
-**Beta Launch: End of January 2026**
-- 5+ worker beta testers
-- 3+ employer beta testers
-- 50+ Cleveland employers in shared registry
-- Revenue generation started
+```bash
+# 1. Fork this repo for your project
 
-**Why Jan 2026?** Investors (TVFCU, CO.LAB) require 12 months of revenue + beta feedback.
+# 2. Define your project vision
+/speckit.constitution
+
+# 3. Create feature specifications
+/speckit.specify
+
+# 4. Plan implementation
+/speckit.plan
+
+# 5. Generate tasks
+/speckit.tasks
+```
+
+## Workflow
+
+```
+Constitution → Specs → Wireframes → LLM Context → Code
+     ↓           ↓          ↓            ↓          ↓
+  Vision     Features    Visuals     Rich AI    Implementation
+                                     Prompts    (ScriptHammer)
+```
+
+## Structure
+
+```
+FirstFrame/
+├── docs/
+│   ├── constitution-template.md   # Project vision template
+│   ├── research/                  # Market & user research
+│   └── design/
+│       └── wireframes/            # SVG wireframes + viewer
+├── specs/
+│   └── example-feature.md         # Feature spec template
+└── CLAUDE.md                      # AI assistant guidance
+```
+
+## Implementation
+
+Once planning is complete, use [ScriptHammer.com](https://scripthammer.com) as your implementation base:
+
+- Next.js 15 + React 19
+- Supabase (auth, database, storage)
+- Tailwind CSS + shadcn/ui
+- Docker-first development
+
+Your FirstFrame specs and wireframes provide the context. ScriptHammer provides the code foundation.
 
 ## SpecKit Commands
 
-Use these to plan features:
-
 | Command | Purpose |
 |---------|---------|
-| `/speckit.specify` | Create feature specification |
-| `/speckit.clarify` | Clarify requirements |
-| `/speckit.plan` | Design implementation |
-| `/speckit.tasks` | Generate task list |
-| `/speckit.implement` | Build the feature |
+| `/speckit.constitution` | Define project vision and principles |
+| `/speckit.specify` | Create feature specifications |
+| `/speckit.clarify` | Refine specs with clarifying questions |
+| `/speckit.plan` | Generate implementation plan |
+| `/speckit.tasks` | Create actionable task list |
+| `/speckit.analyze` | Review spec quality and consistency |
 
-## Related Repositories
+## Why "FirstFrame"?
 
-| Repo | Purpose |
-|------|---------|
-| **ScriptHammer.com** | Template to fork (messaging, auth, components) |
-| **SpokeToWork** | Prototype (28K lines) - domain knowledge reference |
-| **SpokeToWork---Business-Development** | Pitch materials, funding strategy |
-| **SpokeToWork---MVP-Build** | Legacy placeholder (to be archived) |
-
-## What SpokeToWork Does
-
-Helps job seekers without car access find employment within cycling distance:
-- **Company Tracking**: Add employers, track application status
-- **Community Registry**: Shared employer directory (multi-tenant)
-- **Route Planning**: Bicycle directions via OpenRouteService
-- **Messaging**: Coordinate with other job seekers (from ScriptHammer)
-
-See [Constitution](docs/full-constitution-prp.md) for full details.
+- **First Frame** of a movie - start at the beginning
+- **Specs** (specifications) + **Frames** (wireframes) = glasses for project vision
+- See clearly before you build
 
 ---
 
-*Maintainer: Jonathan E Pohlner*
-*Location: Cleveland, Tennessee*
+*Planning template for AI-assisted development*

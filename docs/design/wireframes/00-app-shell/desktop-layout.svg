@@ -38,8 +38,8 @@
 
   <!-- Logo -->
   <circle cx="75" cy="78" r="18" class="primary"/>
-  <text x="75" y="84" text-anchor="middle" fill="white" font-size="14" font-weight="bold">S</text>
-  <text x="105" y="84" fill="white" class="heading">SpokeToWork</text>
+  <text x="75" y="84" text-anchor="middle" fill="white" font-size="14" font-weight="bold">A</text>
+  <text x="105" y="84" fill="white" class="heading">Your App</text>
 
   <!-- Nav -->
   <text x="450" y="84" class="text-md" fill="#d1d5db">Companies</text>
@@ -135,8 +135,8 @@
   <rect x="270" y="198" width="500" height="56" fill="white" stroke="#e5e7eb"/>
   <rect x="285" y="218" width="16" height="16" rx="2" fill="#6366f1"/>
   <polyline points="289,226 293,230 299,220" fill="none" stroke="white" stroke-width="2"/>
-  <text x="320" y="222" class="text-md" font-weight="bold">Life Care Centers</text>
-  <text x="320" y="238" class="text-sm">123 Main St, Cleveland</text>
+  <text x="320" y="222" class="text-md" font-weight="bold">Acme Corporation</text>
+  <text x="320" y="238" class="text-sm">123 Main St, Anytown</text>
   <rect x="500" y="216" width="50" height="22" rx="4" fill="#dcfce7" stroke="#22c55e"/>
   <text x="525" y="231" text-anchor="middle" class="text-sm">2.1 mi</text>
   <rect x="570" y="216" width="75" height="22" rx="11" fill="#dbeafe" stroke="#3b82f6"/>
