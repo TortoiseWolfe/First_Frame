@@ -2,12 +2,10 @@
   <defs>
     <style>
       .bg { fill: #f0f4f8; }
-      .fill-light { fill: #e5e7eb; stroke: #374151; stroke-width: 1; }
       .fill-white { fill: #ffffff; stroke: #374151; stroke-width: 1; }
-      .fill-dark { fill: #1f2937; stroke: #374151; stroke-width: 1; }
+      .fill-dark { fill: #1f2937; }
       .annotation { fill: #6366f1; font-family: monospace; font-size: 10px; }
       .annotation-box { fill: #ffffff; stroke: #6366f1; stroke-width: 2; }
-      .label { fill: #374151; font-family: monospace; font-size: 11px; }
       .heading { fill: #1f2937; font-family: system-ui, sans-serif; font-size: 14px; font-weight: bold; }
       .text-sm { fill: #6b7280; font-family: system-ui, sans-serif; font-size: 10px; }
       .text-md { fill: #374151; font-family: system-ui, sans-serif; font-size: 12px; }
@@ -21,9 +19,7 @@
   <!-- Title -->
   <text x="600" y="25" text-anchor="middle" class="annotation" font-size="14" font-weight="bold">MOBILE LAYOUT - BOTTOM NAVIGATION</text>
 
-  <!-- ============================================ -->
-  <!-- PHONE FRAME -->
-  <!-- ============================================ -->
+  <!-- Phone Frame -->
   <g transform="translate(440, 50)">
     <!-- Phone outline -->
     <rect x="0" y="0" width="320" height="700" rx="24" fill="#1f2937" stroke="#374151" stroke-width="2"/>
@@ -98,33 +94,25 @@
     </g>
   </g>
 
-  <!-- ============================================ -->
-  <!-- ANNOTATIONS -->
-  <!-- ============================================ -->
-
-  <!-- Header annotation -->
+  <!-- Annotations -->
   <rect x="800" y="80" width="160" height="50" rx="4" class="annotation-box"/>
   <text x="880" y="100" text-anchor="middle" class="annotation">HEADER</text>
   <text x="880" y="115" text-anchor="middle" class="annotation">App title + user menu</text>
 
-  <!-- Content annotation -->
   <rect x="800" y="200" width="160" height="65" rx="4" class="annotation-box"/>
   <text x="880" y="220" text-anchor="middle" class="annotation">CONTENT AREA</text>
   <text x="880" y="235" text-anchor="middle" class="annotation">Scrollable content</text>
   <text x="880" y="250" text-anchor="middle" class="annotation">Cards, lists, forms</text>
 
-  <!-- FAB annotation -->
   <rect x="800" y="340" width="160" height="50" rx="4" class="annotation-box"/>
   <text x="880" y="360" text-anchor="middle" class="annotation">FAB</text>
   <text x="880" y="375" text-anchor="middle" class="annotation">Primary action button</text>
 
-  <!-- Bottom nav annotation -->
   <rect x="800" y="450" width="160" height="65" rx="4" class="annotation-box"/>
   <text x="880" y="470" text-anchor="middle" class="annotation">BOTTOM NAV</text>
   <text x="880" y="485" text-anchor="middle" class="annotation">4-5 main sections</text>
   <text x="880" y="500" text-anchor="middle" class="annotation">Active state highlight</text>
 
-  <!-- Safe areas annotation -->
   <rect x="100" y="200" width="160" height="65" rx="4" class="annotation-box"/>
   <text x="180" y="220" text-anchor="middle" class="annotation">SAFE AREAS</text>
   <text x="180" y="235" text-anchor="middle" class="annotation">Account for notch</text>
