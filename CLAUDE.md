@@ -14,9 +14,9 @@ This is a **planning template** for projects using the SpecKit workflow. It cont
 ```bash
 /speckit.constitution   # Define project vision
 /speckit.specify        # Create feature specs
+/speckit.clarify        # Refine requirements
+/wireframe              # Generate SVG wireframes
 ```
-
-Then generate wireframes from your specs.
 
 ## Repository Structure
 
@@ -33,13 +33,12 @@ specs/
 
 ## Generating Wireframes
 
-When a user has specs, help them create SVG wireframes:
-
-1. Read the spec to understand the feature
-2. Reference `docs/design/wireframes/06-component-library.svg` for UI patterns
-3. Create SVG wireframes following the established style
-4. Save to `docs/design/wireframes/[feature-folder]/`
-5. Update `index.html` navigation
+Use `/wireframe` to generate SVGs from specs. The command:
+1. Reads the spec to understand the feature
+2. References `docs/design/wireframes/06-component-library.svg` for UI patterns
+3. Creates SVG wireframes following the established style
+4. Saves to `docs/design/wireframes/[feature-folder]/`
+5. Updates `index.html` navigation
 
 ## Implementation Options
 
@@ -56,6 +55,9 @@ When users are ready to build:
 | `/speckit.constitution` | Define project vision |
 | `/speckit.specify` | Create feature specs |
 | `/speckit.clarify` | Refine requirements |
+| `/wireframe` | Generate SVG wireframes from specs |
 | `/speckit.plan` | Design implementation |
+| `/speckit.checklist` | Generate custom implementation checklist |
 | `/speckit.tasks` | Generate task list |
 | `/speckit.analyze` | Review spec quality |
+| `/speckit.implement` | Execute implementation plan |

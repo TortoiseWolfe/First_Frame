@@ -29,17 +29,13 @@ The specs and wireframes you create become excellent context for AI-assisted dev
 
 # 3. Create feature specifications
 /speckit.specify
+
+# 4. Refine requirements
+/speckit.clarify
+
+# 5. Generate wireframes
+/wireframe
 ```
-
-That's it! Your specs become the foundation for everything else.
-
-## Creating Wireframes from Specs
-
-Once you have specs, ask Claude to generate SVG wireframes:
-
-> "Based on my spec for [feature], create an SVG wireframe showing the [list view / form / dashboard]. Follow the patterns in `06-component-library.svg`."
-
-Save wireframes to `docs/design/wireframes/` and add navigation links to `index.html`.
 
 ## Structure
 
@@ -72,9 +68,12 @@ Continue using this repo with SpecKit's full workflow (`/speckit.plan`, `/specki
 | `/speckit.constitution` | Define project vision and principles |
 | `/speckit.specify` | Create feature specifications |
 | `/speckit.clarify` | Refine specs with clarifying questions |
+| `/wireframe` | Generate SVG wireframes from specs |
 | `/speckit.plan` | Generate implementation plan |
+| `/speckit.checklist` | Generate custom implementation checklist |
 | `/speckit.tasks` | Create actionable task list |
 | `/speckit.analyze` | Review spec quality and consistency |
+| `/speckit.implement` | Execute implementation plan |
 
 ## Why "FirstFrame"?
 
