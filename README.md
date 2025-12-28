@@ -41,18 +41,23 @@ That's infinitely more useful than describing your UI in prose.
 ## 🚀 Quick Start
 
 ```bash
-# 1. Fork this repo for your project
+# 1. Fork and clone this repo
+git clone https://github.com/YOUR-USERNAME/First-Frame.git
+cd First-Frame
 
-# 2. Define your project vision
+# 2. Start Claude Code
+claude
+
+# 3. Define your project vision
 /speckit.constitution
 
-# 3. Create feature specifications
+# 4. Create feature specifications
 /speckit.specify
 
-# 4. Refine requirements
+# 5. Refine requirements
 /speckit.clarify
 
-# 5. Generate wireframes
+# 6. Generate wireframes
 /wireframe
 ```
 
