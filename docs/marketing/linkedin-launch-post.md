@@ -48,7 +48,7 @@ That's infinitely more useful than describing your UI in prose.
 The FirstFrame template includes:
 
 - An interactive wireframe viewer with pan, zoom, and keyboard navigation
-- A component library SVG showing buttons, forms, cards, tables, and status indicators
+- Example component library SVG demonstrating UI patterns (create your own from your specs)
 - GitHub's SpecKit workflow commands built-in: https://github.com/github/spec-kit
 - Dark and light theme support for your wireframes
 

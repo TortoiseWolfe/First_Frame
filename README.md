@@ -19,6 +19,21 @@ FirstFrame is a planning-first development template. It helps you:
 
 The specs and wireframes you create become excellent context for AI-assisted development.
 
+## Why SVG Wireframes?
+
+SVGs are text-based XML. When you create wireframes as SVGs, you're not just making pretty pictures - you're generating structured, semantic context that an LLM can actually understand.
+
+Your AI assistant can read an SVG and know: "This is a 3-column layout. The sidebar has navigation. The main content has a data table. The detail panel shows the selected item."
+
+That's infinitely more useful than describing your UI in prose.
+
+## What's Included
+
+- Interactive wireframe viewer with pan, zoom, and keyboard navigation
+- Example component library SVG demonstrating UI patterns (create your own from your specs)
+- [GitHub's SpecKit](https://github.com/github/spec-kit) workflow commands built-in
+- Dark and light theme support for wireframes
+
 ## Quick Start
 
 ```bash
@@ -77,9 +92,17 @@ Continue using this repo with SpecKit's full workflow (`/speckit.plan`, `/specki
 
 ## Why "FirstFrame"?
 
-- **First Frame** of a movie - start at the beginning
-- **Specs** (specifications) + **Frames** (wireframes) = glasses for project vision
-- See clearly before you build
+Every great film starts with a single frame. Before the action, before the drama - there's that first image that sets everything in motion. Building software should work the same way.
+
+The name is intentional wordplay:
+
+**"First Frame"** - Like the opening shot of a movie, establish your vision before the story unfolds. Start at the beginning. See the whole picture before you build it.
+
+**"Specs"** - These are your specifications, the detailed requirements that define what you're building. But specs are also glasses - the lenses through which you see your project with crystal clarity.
+
+**"Frames"** - The wireframes that hold your vision in place. Just like glasses have frames that support the lenses, your UI wireframes provide the structure that supports your specifications.
+
+**Specs + Frames = clear vision, properly supported.**
 
 ---
 
