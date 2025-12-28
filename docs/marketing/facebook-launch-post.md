@@ -1,19 +1,26 @@
-# Facebook Post: FirstFrame Launch (Long-Form with Images)
+# Facebook Post: FirstFrame Launch
 
-## Platform Notes
-- Facebook character limit: 63,206 characters
-- Supports inline images and carousels
-- Images below can be attached or embedded
+<!-- METADATA FOR POST MANAGER
+Platform: Facebook
+Character Limit: 63,206 characters
+Supports: Inline images and carousels
 
-## Images to Attach
+Images to Attach:
 1. Preview: https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/preview.svg
 2. Desktop Layout: https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/00-app-shell/desktop-layout.svg
 3. Mobile Layout: https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/00-app-shell/mobile-layout.svg
 4. Component Library: https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/06-components/component-library.svg
 
+Links:
+- Wireframe Viewer: https://tortoisewolfe.github.io/First-Frame/design/wireframes/
+- GitHub: https://github.com/TortoiseWolfe/First-Frame
+- ScriptHammer: https://scripthammer.com
+- SpecKit: https://github.com/github/spec-kit
+-->
+
 ---
 
-## Draft Post
+## Copy Below This Line
 
 🎬 **Every great film starts with a single frame.**
 
@@ -23,11 +30,9 @@ Building software should work the same way.
 
 I just open-sourced **FirstFrame** - a planning template that helps you see your project clearly before writing a single line of code.
 
-![FirstFrame Preview](https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/preview.svg)
-
 ---
 
-## 🎭 The Name is Intentional Wordplay
+🎭 **The Name is Intentional Wordplay**
 
 🎯 **"First Frame"** - Like the opening shot of a movie, you need to establish your vision before the story unfolds. Start at the beginning. See the whole picture before you build it.
 
@@ -39,7 +44,7 @@ I just open-sourced **FirstFrame** - a planning template that helps you see your
 
 ---
 
-## 📋 The Workflow
+📋 **The Workflow**
 
 Here's how FirstFrame works:
 
@@ -52,19 +57,17 @@ That last point is where the magic happens.
 
 ---
 
-## 🧩 Why SVG Wireframes?
+🧩 **Why SVG Wireframes?**
 
 SVGs are text-based XML. When you create wireframes as SVGs, you're not just making pretty pictures - you're generating **structured, semantic context** that an LLM can actually understand.
 
 Your AI assistant can read an SVG and know: *"This is a 3-column layout. The sidebar has navigation. The main content has a data table. The detail panel shows the selected item."*
 
-![Desktop Layout - 3 Column](https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/00-app-shell/desktop-layout.svg)
-
 That's infinitely more useful than describing your UI in prose. The wireframe becomes documentation that both humans AND machines can understand.
 
 ---
 
-## 📦 What's Included
+📦 **What's Included**
 
 FirstFrame comes with everything you need to start planning:
 
@@ -72,25 +75,21 @@ FirstFrame comes with everything you need to start planning:
 
 🎨 **Example Component Library** - Buttons, forms, cards, tables, status indicators. Use these patterns as starting points for your own component specifications.
 
-![Component Library](https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/06-components/component-library.svg)
-
 ⚙️ **GitHub's SpecKit Built-In** - The full SpecKit workflow is integrated. Define specs, clarify requirements, generate wireframes, plan implementation - all with simple slash commands.
 
 🌗 **Dark and Light Themes** - Generate wireframes in either theme to match your project's aesthetic.
 
 ---
 
-## 📱 Responsive from Day One
+📱 **Responsive from Day One**
 
 Plan your mobile experience alongside desktop. The template includes mobile layout patterns so you're thinking responsive from the first frame.
 
-![Mobile Layout](https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/00-app-shell/mobile-layout.svg)
-
 ---
 
-## 🚀 Getting Started
+🚀 **Getting Started**
 
-```bash
+```
 # 1. Fork and clone
 git clone https://github.com/YOUR-USERNAME/First-Frame.git
 cd First-Frame
@@ -107,7 +106,7 @@ claude
 
 ---
 
-## ⚡ When You're Ready to Build
+⚡ **When You're Ready to Build**
 
 Your specs and wireframes become the blueprint. Two paths forward:
 
@@ -119,7 +118,7 @@ Use the full SpecKit workflow right here: `/speckit.plan`, `/speckit.tasks`, `/s
 
 ---
 
-## 🛑 Stop coding before you know what you're building.
+🛑 **Stop coding before you know what you're building.**
 
 👀 **See the live wireframe viewer:**
 https://tortoisewolfe.github.io/First-Frame/design/wireframes/
@@ -134,4 +133,8 @@ https://github.com/github/spec-kit
 
 **See your project clearly from the first frame.** 🎬
 
-#OpenSource #WebDevelopment #AI #ClaudeCode #LLM #NextJS #React #Wireframes #ProductDesign #UXDesign #SoftwareEngineering #BuildInPublic #IndieHackers #DevTools #AIAssistedDevelopment #SpecKit #GitHub #Facebook #SocialMedia
+#OpenSource #WebDevelopment #AI #ClaudeCode #LLM #NextJS #React #Wireframes #ProductDesign #UXDesign #SoftwareEngineering #BuildInPublic #IndieHackers #DevTools #AIAssistedDevelopment #SpecKit #GitHub
+
+---
+
+<!-- Character count: ~3,800 -->

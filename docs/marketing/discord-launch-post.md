@@ -1,12 +1,14 @@
 # Discord Post: FirstFrame Launch
 
-## Character Limit
-- **Standard**: 2,000 characters
-- **Nitro**: 4,000 characters
+<!-- METADATA FOR POST MANAGER
+Platform: Discord
+Character Limit: 2,000 (4,000 with Nitro)
+Image to Attach: https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/preview.svg
+-->
 
 ---
 
-## Short Version (~1,900 characters)
+## Copy Below This Line
 
 🎬 **Just open-sourced FirstFrame** - a planning template that helps you see your project clearly before writing code.
 
@@ -41,9 +43,4 @@ The name is wordplay:
 
 ---
 
-## Image to Attach
-https://raw.githubusercontent.com/TortoiseWolfe/First-Frame/main/docs/design/wireframes/preview.svg
-
----
-
-**Character count**: ~1,850
+<!-- Character count: ~1,850 -->

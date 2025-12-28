@@ -1,18 +1,19 @@
 # LinkedIn Post: FirstFrame Launch
 
-## Character Limits
-- **Max**: 3,000 characters
-- **Before "see more"**: ~200 characters (the hook)
-
-## Links to Include
-- FirstFrame Wireframe Viewer: https://tortoisewolfe.github.io/First-Frame/design/wireframes/
-- FirstFrame GitHub: https://github.com/TortoiseWolfe/First-Frame
+<!-- METADATA FOR POST MANAGER
+Platform: LinkedIn
+Character Limit: 3,000 (first 200 chars show before "see more")
+Links to Include:
+- Wireframe Viewer: https://tortoisewolfe.github.io/First-Frame/design/wireframes/
+- GitHub: https://github.com/TortoiseWolfe/First-Frame
 - ScriptHammer: https://scripthammer.com
-- SpecKit (GitHub's toolkit): https://github.com/github/spec-kit
+- SpecKit: https://github.com/github/spec-kit
+Note: Images must be attached separately when posting
+-->
 
 ---
 
-## Draft Post (~2,900 characters)
+## Copy Below This Line
 
 🎬 Every great film starts with a single frame. Before the action, before the drama, before the audience gasps - there's that first image that sets everything in motion.
 
@@ -70,4 +71,4 @@ See your project clearly from the first frame. 🎬
 
 ---
 
-**Character count**: ~2,900
+<!-- Character count: ~2,900 -->
