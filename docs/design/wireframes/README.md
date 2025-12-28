@@ -17,7 +17,7 @@ Open `index.html` in a browser to view all wireframes with navigation.
 
 ```
 00-app-shell/              Desktop and mobile SPA layouts
-06-component-library.svg   All UI components
+06-components/             UI component reference library
 ```
 
 ## Creating Your Own Wireframes

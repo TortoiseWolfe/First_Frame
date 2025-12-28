@@ -35,7 +35,7 @@ specs/
 
 Use `/wireframe` to generate SVGs from specs. The command:
 1. Reads the spec to understand the feature
-2. References `docs/design/wireframes/06-component-library.svg` for UI patterns
+2. References `docs/design/wireframes/06-components/component-library.svg` for UI patterns
 3. Creates SVG wireframes following the established style
 4. Saves to `docs/design/wireframes/[feature-folder]/`
 5. Updates `index.html` navigation

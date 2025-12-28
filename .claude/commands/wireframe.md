@@ -1,5 +1,5 @@
 ---
-description: Generate SVG wireframes from a spec and add them to the interactive viewer.
+description: Generate SVG wireframes (dark theme) from a spec and add them to the interactive viewer.
 ---
 
 ## User Input
@@ -10,7 +10,7 @@ $ARGUMENTS
 
 ## Outline
 
-Generate SVG wireframes from a feature specification and add them to the FirstFrame wireframe viewer.
+Generate dark-themed SVG wireframes from a feature specification and add them to the FirstFrame wireframe viewer.
 
 ### 1. Identify the Spec
 
@@ -42,39 +42,60 @@ Present the plan to the user for approval before generating.
 
 ### 4. Generate SVG Wireframes
 
-Create SVG wireframes following these patterns from the component library:
+Create SVG wireframes following the dark theme patterns from the component library.
 
 **File location**: `docs/design/wireframes/[feature-folder]/`
 
-**SVG Structure**:
+**Dark Theme SVG Structure**:
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
   <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#d946ef"/>
+    </linearGradient>
     <style>
-      .bg { fill: #f0f4f8; }
-      .fill-white { fill: #ffffff; stroke: #374151; stroke-width: 1; }
-      .fill-dark { fill: #1f2937; }
-      .annotation { fill: #6366f1; font-family: monospace; font-size: 10px; }
-      .annotation-box { fill: #ffffff; stroke: #6366f1; stroke-width: 2; }
-      .heading { fill: #1f2937; font-family: system-ui, sans-serif; font-size: 14px; font-weight: bold; }
-      .text-sm { fill: #6b7280; font-family: system-ui, sans-serif; font-size: 10px; }
-      .text-md { fill: #374151; font-family: system-ui, sans-serif; font-size: 12px; }
-      .primary { fill: #6366f1; }
+      .heading { fill: #ffffff; font-family: system-ui, sans-serif; font-size: 14px; font-weight: bold; }
+      .text-sm { fill: #94a3b8; font-family: system-ui, sans-serif; font-size: 10px; }
+      .text-md { fill: #cbd5e1; font-family: system-ui, sans-serif; font-size: 12px; }
+      .text-muted { fill: #64748b; font-family: system-ui, sans-serif; font-size: 10px; }
+      .annotation { fill: #8b5cf6; font-family: monospace; font-size: 10px; }
     </style>
   </defs>
   <!-- Background -->
-  <rect class="bg" width="1200" height="800"/>
+  <rect width="1200" height="800" fill="url(#bgGrad)"/>
+  <!-- Dot grid pattern -->
+  <g opacity="0.05">
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1" fill="#fff"/>
+    </pattern>
+    <rect width="1200" height="800" fill="url(#dots)"/>
+  </g>
+  <!-- Accent line top -->
+  <rect x="0" y="0" width="1200" height="3" fill="url(#accentGrad)"/>
   <!-- Title -->
-  <text x="600" y="25" text-anchor="middle" class="annotation" font-size="14" font-weight="bold">WIREFRAME TITLE</text>
+  <text x="600" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#64748b" letter-spacing="1">WIREFRAME TITLE</text>
   <!-- Content here -->
 </svg>
 ```
 
+**Dark Theme Color Palette**:
+- Background: gradient `#0f172a` → `#1e293b`
+- Primary: `#8b5cf6` (violet)
+- Accent: `#d946ef` (fuchsia)
+- Panels: `#1e293b`, `#334155`
+- Borders: `#475569`
+- Text: `#fff` (headings), `#94a3b8`/`#cbd5e1` (body), `#64748b` (muted)
+- Success: `#22c55e`, Warning: `#eab308`, Error: `#ef4444`
+
 **Design Guidelines**:
-- Use consistent colors: Primary #6366f1, Success #22c55e, Warning #eab308, Error #ef4444
 - Include annotation boxes to explain UI elements
 - Show realistic placeholder data (not "Lorem ipsum")
-- Follow patterns from `docs/design/wireframes/06-component-library.svg`
+- Follow patterns from `docs/design/wireframes/06-components/component-library.svg`
 
 ### 5. Update the Wireframe Viewer
 

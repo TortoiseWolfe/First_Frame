@@ -18,7 +18,7 @@ const wireframes = [
   { path: '05-employer-features/dashboard.svg', title: 'Dashboard' },
   { path: '05-employer-features/claim-company.svg', title: 'Claim Company' },
   { path: '05-employer-features/post-job.svg', title: 'Post Job' },
-  { path: '06-component-library.svg', title: 'Component Library' },
+  { path: '06-components/component-library.svg', title: 'Component Library' },
 ];
 
 test.describe('Wireframe Viewer', () => {
@@ -111,7 +111,7 @@ test.describe('Wireframe Viewer', () => {
 
   test('last wireframe disables next button', async ({ page }) => {
     // Navigate to last wireframe via sidebar
-    await page.click('a[data-svg="06-component-library.svg"]');
+    await page.click('a[data-svg="06-components/component-library.svg"]');
 
     // Next should be disabled
     await expect(page.locator('#next')).toBeDisabled();
