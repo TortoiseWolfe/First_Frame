@@ -35,9 +35,9 @@ The name is wordplay:
 
 ⚡ **Ready to build?** Fork ScriptHammer (https://scripthammer.com) for Next.js 15 + React 19 + Supabase foundation.
 
+⚙️ **SpecKit:** https://github.com/github/spec-kit
 👀 **Live viewer:** https://tortoisewolfe.github.io/First-Frame/design/wireframes/
 🍴 **Fork it:** https://github.com/TortoiseWolfe/First-Frame
-⚙️ **SpecKit:** https://github.com/github/spec-kit
 
 🛑 Stop coding before you know what you're building. See your project clearly from the first frame. 🎬
 

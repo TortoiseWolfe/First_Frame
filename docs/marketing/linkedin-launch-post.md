@@ -59,6 +59,9 @@ Let your LLM turn your FirstFrame planning artifacts into working code.
 
 🛑 Stop coding before you know what you're building.
 
+⚙️ Learn about SpecKit:
+https://github.com/github/spec-kit
+
 👀 See the live wireframe viewer:
 https://tortoisewolfe.github.io/First-Frame/design/wireframes/
 

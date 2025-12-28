@@ -120,14 +120,14 @@ Use the full SpecKit workflow right here: `/speckit.plan`, `/speckit.tasks`, `/s
 
 🛑 **Stop coding before you know what you're building.**
 
+⚙️ **Learn about SpecKit:**
+https://github.com/github/spec-kit
+
 👀 **See the live wireframe viewer:**
 https://tortoisewolfe.github.io/First-Frame/design/wireframes/
 
 🍴 **Fork it and start planning:**
 https://github.com/TortoiseWolfe/First-Frame
-
-⚙️ **Learn about SpecKit:**
-https://github.com/github/spec-kit
 
 ---
 
