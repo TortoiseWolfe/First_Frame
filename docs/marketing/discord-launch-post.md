@@ -33,9 +33,8 @@ The name is wordplay:
 - ⚙️ GitHub's SpecKit commands built-in
 - 🌗 Dark/light theme support
 
-⚡ **Ready to build?** Fork ScriptHammer (https://scripthammer.com) for Next.js 15 + React 19 + Supabase foundation.
+⚡ **Ready to build?** Fork ScriptHammer for Next.js 15 + React 19 + Supabase foundation. GitHub's SpecKit commands are built-in.
 
-⚙️ **SpecKit:** https://github.com/github/spec-kit
 👀 **Live viewer:** https://tortoisewolfe.github.io/First-Frame/design/wireframes/
 🍴 **Fork it:** https://github.com/TortoiseWolfe/First-Frame
 
@@ -43,4 +42,4 @@ The name is wordplay:
 
 ---
 
-<!-- Character count: ~1,850 -->
+<!-- Character count: ~1,750 -->
