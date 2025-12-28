@@ -475,6 +475,10 @@
         setZoom(zoom + ZOOM_STEP);
       } else if (e.key === '-' || e.key === '_') {
         setZoom(zoom - ZOOM_STEP);
+      } else if (e.key === 'ArrowUp') {
+        setZoom(zoom + ZOOM_STEP);
+      } else if (e.key === 'ArrowDown') {
+        setZoom(zoom - ZOOM_STEP);
       } else if (e.key === '0') {
         // Reset zoom and pan
         zoom = 0.85;

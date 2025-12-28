@@ -9,8 +9,8 @@ Open `index.html` in a browser to view all wireframes with navigation.
 ### Features
 - Sidebar with clickable index
 - Previous/Next navigation buttons
-- Keyboard navigation (Left/Right arrow keys)
-- Pan and zoom (mouse wheel, drag)
+- Keyboard navigation (Left/Right for prev/next, Up/Down for zoom)
+- Pan and zoom (mouse wheel, drag, +/- keys)
 - Dark theme for contrast with light SVG backgrounds
 
 ## Wireframe Structure
@@ -19,6 +19,17 @@ Open `index.html` in a browser to view all wireframes with navigation.
 00-app-shell/              Desktop and mobile SPA layouts
 06-components/             UI component reference library
 ```
+
+## Development
+
+Start the dev server with hot reload:
+
+```bash
+npm install
+npm run dev
+```
+
+Browser opens automatically and refreshes when you edit any file.
 
 ## Creating Your Own Wireframes
 
