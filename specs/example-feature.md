@@ -45,4 +45,4 @@ See `docs/design/wireframes/` for visual mockups.
 
 ---
 
-*Generated with [SpecKit](https://github.com/speckit) workflow*
+*Generated with [SpecKit](https://github.com/github/spec-kit) workflow*

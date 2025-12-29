@@ -59,6 +59,24 @@ claude
 /wireframe
 ```
 
+## 🐳 SpecKit CLI Installation (Optional)
+
+The `/speckit.*` Claude Code commands work without any installation. But if you want [GitHub's SpecKit CLI](https://github.com/github/spec-kit):
+
+<!-- **With Python:**
+```bash
+pip install uv
+uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
+specify init --here --ai claude
+``` -->
+
+**Without Python (use Docker to install):**
+```bash
+./specify init --here --ai claude    # Auto-installs via Docker on first run
+```
+
+After initialization, SpecKit scripts and templates are local in `.specify/` and run without Docker.
+
 ## 🏗️ Structure
 
 ```
