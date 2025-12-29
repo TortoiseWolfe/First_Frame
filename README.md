@@ -31,12 +31,10 @@ That's infinitely more useful than describing your UI in prose.
 
 ## 📦 What's Included
 
-- 🖥️ Interactive wireframe viewer with pan, zoom, and keyboard navigation
-- 🎨 Example component library SVG demonstrating UI patterns (create your own from your specs)
+- 🖥️ Interactive wireframe viewer with pan, zoom, keyboard navigation, and focus mode
+- 🎨 Side-by-side Desktop + Mobile wireframe layout (1400×800)
 - ⚙️ [GitHub's SpecKit](https://github.com/github/spec-kit) workflow commands built-in
 - 🌗 Dark and light theme support for wireframes
-
-![Desktop Layout](docs/design/wireframes/00-app-shell/desktop-layout.svg)
 
 ## 🚀 Quick Start
 
@@ -85,19 +83,40 @@ When you're ready to build, you have options:
 **Option B: Stay in FirstFrame**
 Continue using this repo with SpecKit's full workflow (`/speckit.plan`, `/speckit.tasks`, `/speckit.implement`). Your specs and wireframes guide development right here.
 
-## 🛠️ SpecKit Commands
+## 🛠️ Commands
+
+### SpecKit Workflow
 
 | Command | Purpose |
 |---------|---------|
 | `/speckit.constitution` | Define project vision and principles |
 | `/speckit.specify` | Create feature specifications |
 | `/speckit.clarify` | Refine specs with clarifying questions |
-| `/wireframe` | Generate SVG wireframes from specs |
+| `/wireframe` | Generate dark theme SVG wireframes (1400×800, side-by-side) |
+| `/wireframe-light` | Generate light theme SVG wireframes |
 | `/speckit.plan` | Generate implementation plan |
 | `/speckit.checklist` | Generate custom implementation checklist |
 | `/speckit.tasks` | Create actionable task list |
+| `/speckit.taskstoissues` | Convert tasks to GitHub issues |
 | `/speckit.analyze` | Review spec quality and consistency |
 | `/speckit.implement` | Execute implementation plan |
+
+### Wireframe Viewer
+
+| Command | Purpose |
+|---------|---------|
+| `/hot-reload-viewer` | Start wireframe viewer at localhost:3000 |
+| `/svg-to-png` | Convert SVG wireframes to PNG (1200×800) |
+
+### Keyboard Shortcuts
+
+| Key | Action |
+|-----|--------|
+| **F** | Toggle focus mode (hide sidebar/footer) |
+| **Escape** | Exit focus mode |
+| **←/→** | Previous/Next wireframe |
+| **↑/↓** or **+/-** | Zoom in/out |
+| **0** | Reset zoom to 85% |
 
 ## 🎬 Why "FirstFrame"?
 

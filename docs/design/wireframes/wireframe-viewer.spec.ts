@@ -1,25 +1,9 @@
 import { test, expect } from '@playwright/test';
 import * as path from 'path';
 
-const wireframes = [
-  { path: '00-app-shell/desktop-layout.svg', title: 'Desktop Layout' },
-  { path: '00-app-shell/mobile-layout.svg', title: 'Mobile Layout' },
-  { path: '01-company-tracking/list-view.svg', title: 'List View' },
-  { path: '01-company-tracking/add-company.svg', title: 'Add Company' },
-  { path: '01-company-tracking/detail-panel.svg', title: 'Detail Panel' },
-  { path: '02-home-location/onboarding-prompt.svg', title: 'Onboarding Prompt' },
-  { path: '02-home-location/settings-update.svg', title: 'Settings Update' },
-  { path: '03-shared-registry/browse-filter.svg', title: 'Browse Filter' },
-  { path: '03-shared-registry/contribute-flow.svg', title: 'Contribute Flow' },
-  { path: '03-shared-registry/duplicate-warning.svg', title: 'Duplicate Warning' },
-  { path: '04-route-planning/route-list.svg', title: 'Route List' },
-  { path: '04-route-planning/create-route.svg', title: 'Create Route' },
-  { path: '04-route-planning/directions-view.svg', title: 'Directions View' },
-  { path: '05-employer-features/dashboard.svg', title: 'Dashboard' },
-  { path: '05-employer-features/claim-company.svg', title: 'Claim Company' },
-  { path: '05-employer-features/post-job.svg', title: 'Post Job' },
-  { path: '06-components/component-library.svg', title: 'Component Library' },
-];
+// Wireframes array - update this when wireframes are added/removed
+// Currently empty - wireframes will be added by /wireframe command
+const wireframes: { path: string; title: string }[] = [];
 
 test.describe('Wireframe Viewer', () => {
   let consoleErrors: string[] = [];
@@ -48,80 +32,42 @@ test.describe('Wireframe Viewer', () => {
     expect(consoleErrors).toHaveLength(0);
   });
 
-  test('displays correct initial state', async ({ page }) => {
-    // Check title
-    await expect(page.locator('#current-info .title')).toHaveText('Desktop Layout');
-    await expect(page.locator('#current-info .counter')).toHaveText('1 / 17');
-
-    // Previous should be disabled
-    await expect(page.locator('#prev')).toBeDisabled();
-
-    // Next should be enabled
-    await expect(page.locator('#next')).toBeEnabled();
+  test('displays correct initial state (empty)', async ({ page }) => {
+    // Check empty state
+    await expect(page.locator('#current-info .title')).toHaveText('No wireframes yet');
+    await expect(page.locator('#current-info .counter')).toHaveText('0 / 0');
   });
 
-  test('next button navigates forward', async ({ page }) => {
-    const nextBtn = page.locator('#next');
+  // Navigation tests are skipped when no wireframes exist
+  // They will be re-enabled when wireframes are added via /wireframe command
+  test.describe('Navigation (requires wireframes)', () => {
+    test.skip(wireframes.length === 0, 'No wireframes to test navigation');
 
-    // Click next
-    await nextBtn.click();
+    test('next button navigates forward', async ({ page }) => {
+      const nextBtn = page.locator('#next');
+      await nextBtn.click();
+      await expect(page.locator('#current-info .counter')).toContainText('2 /');
+      await expect(page.locator('#prev')).toBeEnabled();
+    });
 
-    // Should show second wireframe
-    await expect(page.locator('#current-info .title')).toHaveText('Mobile Layout');
-    await expect(page.locator('#current-info .counter')).toHaveText('2 / 17');
+    test('previous button navigates backward', async ({ page }) => {
+      await page.locator('#next').click();
+      await page.locator('#prev').click();
+      await expect(page.locator('#current-info .counter')).toContainText('1 /');
+    });
 
-    // Previous should now be enabled
-    await expect(page.locator('#prev')).toBeEnabled();
-  });
-
-  test('previous button navigates backward', async ({ page }) => {
-    // First navigate forward
-    await page.locator('#next').click();
-    await expect(page.locator('#current-info .counter')).toHaveText('2 / 17');
-
-    // Then navigate back
-    await page.locator('#prev').click();
-    await expect(page.locator('#current-info .counter')).toHaveText('1 / 17');
-    await expect(page.locator('#current-info .title')).toHaveText('Desktop Layout');
-  });
-
-  test('sidebar links navigate to correct wireframes', async ({ page }) => {
-    // Click a specific sidebar link
-    await page.click('a[data-svg="04-route-planning/create-route.svg"]');
-
-    // Should update to that wireframe
-    await expect(page.locator('#current-info .title')).toHaveText('Create Route');
-    await expect(page.locator('#current-info .counter')).toHaveText('12 / 17');
-
-    // Link should be active
-    await expect(
-      page.locator('a[data-svg="04-route-planning/create-route.svg"]')
-    ).toHaveClass(/active/);
-  });
-
-  test('keyboard navigation works', async ({ page }) => {
-    // Press right arrow
-    await page.keyboard.press('ArrowRight');
-    await expect(page.locator('#current-info .counter')).toHaveText('2 / 17');
-
-    // Press left arrow
-    await page.keyboard.press('ArrowLeft');
-    await expect(page.locator('#current-info .counter')).toHaveText('1 / 17');
-  });
-
-  test('last wireframe disables next button', async ({ page }) => {
-    // Navigate to last wireframe via sidebar
-    await page.click('a[data-svg="06-components/component-library.svg"]');
-
-    // Next should be disabled
-    await expect(page.locator('#next')).toBeDisabled();
-
-    // Previous should be enabled
-    await expect(page.locator('#prev')).toBeEnabled();
+    test('keyboard navigation works', async ({ page }) => {
+      await page.keyboard.press('ArrowRight');
+      await expect(page.locator('#current-info .counter')).toContainText('2 /');
+      await page.keyboard.press('ArrowLeft');
+      await expect(page.locator('#current-info .counter')).toContainText('1 /');
+    });
   });
 });
 
 test.describe('Wireframe Screenshots', () => {
+  test.skip(wireframes.length === 0, 'No wireframes to capture');
+
   test('captures all wireframes for visual review', async ({ page }) => {
     const indexPath = path.resolve(__dirname, 'index.html');
     await page.goto(`file://${indexPath}`);
@@ -146,6 +92,8 @@ test.describe('Wireframe Screenshots', () => {
 });
 
 test.describe('SVG XML Validation', () => {
+  test.skip(wireframes.length === 0, 'No wireframes to validate');
+
   test('all SVGs load without XML parsing errors', async ({ page }) => {
     const errors: string[] = [];
 

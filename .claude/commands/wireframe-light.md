@@ -51,7 +51,7 @@ Create SVG wireframes following the light theme patterns.
 
 **Side-by-Side Layout Template** (Desktop left, Mobile right):
 ```xml
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" width="1400" height="800">
   <defs>
     <style>
       /* Typography - use these classes, not inline sizes */
@@ -71,25 +71,25 @@ Create SVG wireframes following the light theme patterns.
   </defs>
 
   <!-- Background -->
-  <rect width="1200" height="800" fill="#f0f4f8"/>
+  <rect width="1400" height="800" fill="#f0f4f8"/>
 
   <!-- Title -->
-  <text x="600" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#9ca3af" letter-spacing="1">WIREFRAME TITLE</text>
+  <text x="700" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#9ca3af" letter-spacing="1">WIREFRAME TITLE</text>
 
   <!-- DESKTOP SECTION (left) -->
   <text x="40" y="52" class="label-desktop">DESKTOP</text>
   <g id="desktop-view">
-    <!-- Desktop area: x=40, y=60, width=700, height=680 -->
-    <!-- 3-column layout: sidebar 160px | main 340px | detail 180px (10px gaps) -->
-    <!-- Header: x=40, y=60, width=700, height=50 -->
-    <!-- Sidebar: x=40, y=120, width=160 -->
-    <!-- Main: x=210, y=120, width=340 -->
-    <!-- Detail: x=560, y=120, width=180 -->
+    <!-- Desktop area: x=40, y=60, width=900, height=680 -->
+    <!-- 3-column layout: sidebar 200px | main 440px | detail 240px (10px gaps) -->
+    <!-- Header: x=40, y=60, width=900, height=50 -->
+    <!-- Sidebar: x=40, y=120, width=200 -->
+    <!-- Main: x=250, y=120, width=440 -->
+    <!-- Detail: x=700, y=120, width=240 -->
   </g>
 
   <!-- MOBILE SECTION (right) -->
-  <text x="780" y="52" class="label-mobile">MOBILE</text>
-  <g id="mobile-view" transform="translate(780, 60)">
+  <text x="980" y="52" class="label-mobile">MOBILE</text>
+  <g id="mobile-view" transform="translate(980, 60)">
     <!-- Phone frame: 360x700, rx=24 -->
     <rect x="0" y="0" width="360" height="700" rx="24" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
     <!-- Screen area: x=10, y=10, width=340, height=680, rx=16 -->
@@ -105,13 +105,13 @@ Create SVG wireframes following the light theme patterns.
 **Layout Dimensions**:
 | Section | Position | Size | Notes |
 |---------|----------|------|-------|
-| Desktop area | x=40, y=60 | 700×680 | 3-column layout |
-| - Sidebar | x=40 | 160px wide | Navigation |
-| - Main | x=210 | 340px wide | Primary content |
-| - Detail | x=560 | 180px wide | Item details |
+| Desktop area | x=40, y=60 | 900×680 | 3-column layout |
+| - Sidebar | x=40 | 200px wide | Navigation |
+| - Main | x=250 | 440px wide | Primary content |
+| - Detail | x=700 | 240px wide | Item details |
 | - Gaps | | 10px | Between columns |
-| Mobile area | x=780, y=60 | 360×700 | Phone frame |
-| - Content | x=790, y=70 | 340×660 | 10px padding |
+| Mobile area | x=980, y=60 | 360×700 | Phone frame |
+| - Content | x=990, y=70 | 340×660 | 10px padding |
 
 **Component Sizing Standards** (use consistently):
 | Component | Desktop | Mobile | rx |
