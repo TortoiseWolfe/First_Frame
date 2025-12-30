@@ -82,6 +82,14 @@ Create SVG wireframes following the light theme patterns.
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" width="1400" height="800">
   <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#f0f4f8"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#d946ef"/>
+    </linearGradient>
     <style>
       /* Typography - use these classes, not inline sizes */
       .heading-lg { fill: #1f2937; font-family: system-ui, sans-serif; font-size: 20px; font-weight: bold; }
@@ -100,7 +108,18 @@ Create SVG wireframes following the light theme patterns.
   </defs>
 
   <!-- Background -->
-  <rect width="1400" height="800" fill="#f0f4f8"/>
+  <rect width="1400" height="800" fill="url(#bgGrad)"/>
+
+  <!-- Dot grid pattern -->
+  <g opacity="0.3">
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1" fill="#9ca3af"/>
+    </pattern>
+    <rect width="1400" height="800" fill="url(#dots)"/>
+  </g>
+
+  <!-- Accent line top -->
+  <rect x="0" y="0" width="1400" height="3" fill="url(#accentGrad)"/>
 
   <!-- Title -->
   <text x="700" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#9ca3af" letter-spacing="1">WIREFRAME TITLE</text>
