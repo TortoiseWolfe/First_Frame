@@ -74,7 +74,7 @@ Present your strategy recommendation to the user before generating.
 
 ### 4. Generate SVG Wireframes
 
-Create SVG wireframes following the light theme patterns.
+Create SVG wireframes following the light theme patterns from the component library.
 
 **File location**: `docs/design/wireframes/[feature-folder]/`
 
@@ -101,9 +101,6 @@ Create SVG wireframes following the light theme patterns.
       /* Layout labels */
       .label-desktop { fill: #8b5cf6; font-family: monospace; font-size: 11px; font-weight: bold; }
       .label-mobile { fill: #d946ef; font-family: monospace; font-size: 11px; font-weight: bold; }
-      /* Panels */
-      .panel { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1; }
-      .panel-dark { fill: #f3f4f6; stroke: #d1d5db; stroke-width: 1; }
     </style>
   </defs>
 
@@ -175,11 +172,12 @@ Create SVG wireframes following the light theme patterns.
 | Avatar small | r=16 | r=14 | circle |
 
 **Light Theme Color Palette**:
-- Background: `#f0f4f8`
+- Background: gradient `#ffffff` → `#f0f4f8`
 - Primary: `#8b5cf6` (violet)
 - Accent: `#d946ef` (fuchsia)
-- Panels: `#ffffff` with `#374151` borders
-- Text: `#1f2937` (headings), `#374151` (body), `#6b7280` (muted)
+- Panels: `#ffffff`, `#f3f4f6`
+- Borders: `#e5e7eb`, `#d1d5db`
+- Text: `#1f2937` (headings), `#374151`/`#6b7280` (body), `#9ca3af` (muted)
 - Success: `#22c55e`, Warning: `#eab308`, Error: `#ef4444`
 
 **Design Guidelines**:
