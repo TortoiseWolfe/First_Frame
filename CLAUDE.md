@@ -71,14 +71,20 @@ mcp__MCP_DOCKER__browser_navigate url="http://host.docker.internal:3000"
 Use `/wireframe` (dark theme) or `/wireframe-light` (light theme) to generate SVGs from specs:
 
 1. Reads the spec to understand the feature
-2. Creates **side-by-side** wireframes (Desktop left, Mobile right) at **1400×800**
+2. Creates **side-by-side** wireframes (Desktop left, Mobile right) - default **1400×800**, expandable for complex features
 3. Saves SVGs to `docs/design/wireframes/[feature-folder]/`
 4. Updates `index.html` navigation (wireframes array + nav section)
 
+### SVG Canvas Sizes
+- **Standard**: 1400×800 (default)
+- **Wide**: 1600×800 (extra annotation margins)
+- **Tall**: 1400×1000 (complex vertical layouts)
+- **Extended**: 1600×1000 (full annotation mode)
+
 ### SVG Layout Dimensions
-- **Canvas**: 1400×800
 - **Desktop area**: x=40, y=60, 900px wide (3-column: 200 sidebar | 440 main | 240 detail)
 - **Mobile area**: x=980, y=60, 360×700 phone frame
+- For wide canvas (1600): shift Desktop to x=140, Mobile to x=1080
 
 ### SVG Dark Theme Colors
 - Background: gradient `#0f172a` to `#1e293b`
