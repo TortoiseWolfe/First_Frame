@@ -13,14 +13,14 @@
   <meta property="og:url" content="https://tortoisewolfe.github.io/First-Frame/design/wireframes/">
   <meta property="og:title" content="FirstFrame Wireframes">
   <meta property="og:description" content="Interactive wireframe viewer for project planning. Example SPA layouts demonstrating the FirstFrame template structure.">
-  <meta property="og:image" content="https://tortoisewolfe.github.io/First-Frame/design/wireframes/preview.png">
+  <meta property="og:image" content="https://tortoisewolfe.github.io/First-Frame/design/wireframes/png/og-preview.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://tortoisewolfe.github.io/First-Frame/design/wireframes/">
   <meta name="twitter:title" content="FirstFrame Wireframes">
   <meta name="twitter:description" content="Interactive wireframe viewer for project planning. Example SPA layouts demonstrating the FirstFrame template structure.">
-  <meta name="twitter:image" content="https://tortoisewolfe.github.io/First-Frame/design/wireframes/preview.png">
+  <meta name="twitter:image" content="https://tortoisewolfe.github.io/First-Frame/design/wireframes/png/og-preview.png">
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-N342H6T3VS"></script>
@@ -350,20 +350,55 @@
   <nav>
     <h1><a href="https://github.com/TortoiseWolfe/First-Frame" target="_blank">FirstFrame</a></h1>
 
+    <!-- 01 - Viewer -->
     <div class="nav-section">
-      <h2>01 - Dashboard</h2>
+      <h2>01 - Viewer</h2>
       <div class="nav-links">
-        <a href="#" data-svg="01-dashboard/dashboard.svg">
-          User Dashboard
-          <span class="path">Activity + Quick Actions</span>
+        <a href="#" data-svg="01-viewer/viewer.svg">
+          Viewer Interface
+          <span class="path">The wireframe viewer UI</span>
         </a>
       </div>
     </div>
+
+    <!-- 02 - Workflow -->
+    <div class="nav-section">
+      <h2>02 - Workflow</h2>
+      <div class="nav-links">
+        <a href="#" data-svg="02-workflow/workflow.svg">
+          Workflow
+          <span class="path">Claude Code + phases</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 03 - Hero -->
+    <div class="nav-section">
+      <h2>03 - Hero</h2>
+      <div class="nav-links">
+        <a href="#" data-svg="03-hero/hero.svg">
+          Hero
+          <span class="path">Marketing landing</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 04 - Components -->
+    <div class="nav-section">
+      <h2>04 - Components</h2>
+      <div class="nav-links">
+        <a href="#" data-svg="04-components/components.svg">
+          Components
+          <span class="path">Reference library</span>
+        </a>
+      </div>
+    </div>
+
   </nav>
 
   <main>
     <div id="viewer-container">
-      <img id="viewer" src="01-dashboard/dashboard.svg" alt="Wireframe preview" draggable="false">
+      <img id="viewer" src="01-viewer/viewer.svg" alt="Wireframe preview" draggable="false">
     </div>
 
     <footer>
@@ -396,7 +431,14 @@
 
   <script>
     const wireframes = [
-      { path: '01-dashboard/dashboard.svg', title: 'User Dashboard' }
+      // 01 - Viewer
+      { path: '01-viewer/viewer.svg', title: 'Viewer Interface' },
+      // 02 - Workflow
+      { path: '02-workflow/workflow.svg', title: 'Workflow' },
+      // 03 - Hero
+      { path: '03-hero/hero.svg', title: 'Hero' },
+      // 04 - Components
+      { path: '04-components/components.svg', title: 'Components' },
     ];
 
     let currentIndex = 0;
