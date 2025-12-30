@@ -21,15 +21,25 @@ npm test                         # Run Playwright tests
 npx playwright install chromium  # Install browser (first time)
 ```
 
-### SpecKit Workflow
+### Features vs Specs
 
+- **Feature** = The idea (natural language description of what you want to build)
+- **Spec** = Structured requirements derived from the feature via `/specify`
+
+### SpecKit Workflow (extends GitHub SpecKit)
+
+**Phase 1: Vision & Design**
 ```bash
-/speckit.constitution   # Define project vision
-/speckit.specify        # Create feature specs
+/speckit.specify        # Create spec from feature description
 /speckit.clarify        # Refine requirements
-/wireframe              # Generate dark theme SVG wireframes (1400x800, side-by-side)
+/wireframe              # Generate dark theme SVG wireframes (1400x800)
 /wireframe-light        # Generate light theme SVG wireframes
-/speckit.plan           # Design implementation
+# ⛔ HARD STOP - Review wireframes with stakeholders before proceeding
+```
+
+**Phase 2: Implementation**
+```bash
+/speckit.plan           # Design implementation approach
 /speckit.checklist      # Generate implementation checklist
 /speckit.tasks          # Generate task list
 /speckit.taskstoissues  # Convert tasks to GitHub issues

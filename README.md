@@ -38,25 +38,38 @@ That's infinitely more useful than describing your UI in prose.
 
 ## 🚀 Quick Start
 
+### Phase 1: Vision & Design
+
 ```bash
-# 1. Fork and clone this repo
+# Fork and clone
 git clone https://github.com/YOUR-USERNAME/First-Frame.git
 cd First-Frame
 
-# 2. Start Claude Code
+# Start Claude Code
 claude
 
-# 3. Define your project vision
-/speckit.constitution
-
-# 4. Create feature specifications
+# Create spec from your feature idea
 /speckit.specify
 
-# 5. Refine requirements
+# Refine requirements
 /speckit.clarify
 
-# 6. Generate wireframes
+# Generate wireframes
 /wireframe
+```
+
+### ⛔ HARD STOP
+
+**Review wireframes with stakeholders before proceeding.** This is your last chance to validate vision before implementation.
+
+### Phase 2: Implementation
+
+```bash
+/speckit.plan        # Design implementation approach
+/speckit.checklist   # Generate implementation checklist
+/speckit.tasks       # Create task breakdown
+/speckit.analyze     # Review spec quality
+/speckit.implement   # Execute the plan
 ```
 
 ## 🐳 SpecKit CLI Installation (Optional)
@@ -103,17 +116,23 @@ Continue using this repo with SpecKit's full workflow (`/speckit.plan`, `/specki
 
 ## 🛠️ Commands
 
-### SpecKit Workflow
+### Phase 1: Vision & Design
 
 | Command | Purpose |
 |---------|---------|
-| `/speckit.constitution` | Define project vision and principles |
-| `/speckit.specify` | Create feature specifications |
+| `/speckit.specify` | Create structured spec from feature description |
 | `/speckit.clarify` | Refine specs with clarifying questions |
-| `/wireframe` | Generate dark theme SVG wireframes (1400×800, side-by-side) |
+| `/wireframe` | Generate dark theme SVG wireframes (1400×800) |
 | `/wireframe-light` | Generate light theme SVG wireframes |
-| `/speckit.plan` | Generate implementation plan |
-| `/speckit.checklist` | Generate custom implementation checklist |
+
+**⛔ Review wireframes before proceeding to Phase 2**
+
+### Phase 2: Implementation
+
+| Command | Purpose |
+|---------|---------|
+| `/speckit.plan` | Design implementation approach |
+| `/speckit.checklist` | Generate implementation checklist |
 | `/speckit.tasks` | Create actionable task list |
 | `/speckit.taskstoissues` | Convert tasks to GitHub issues |
 | `/speckit.analyze` | Review spec quality and consistency |
@@ -139,6 +158,8 @@ Continue using this repo with SpecKit's full workflow (`/speckit.plan`, `/specki
 ## 🎬 Why "FirstFrame"?
 
 Every great film starts with a single frame. Before the action, before the drama - there's that first image that sets everything in motion. Building software should work the same way.
+
+**Every movie starts with a storyboard** - rough sketches that visualize scenes before filming begins. Directors don't shoot first and figure out the story later. They plan every shot. Wireframes are your storyboard.
 
 The name is intentional wordplay:
 
