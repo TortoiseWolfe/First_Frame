@@ -211,6 +211,49 @@ Leader lines should connect annotations to their **adjacent** view, not reach ac
 <!-- NOTE: Add leader line to the leader-lines group at end of SVG -->
 ```
 
+#### Annotation Vertical Ordering (Prevent Crossing Lines)
+
+**Critical**: Order annotations in the margin to match the vertical position of their targets in the view. This prevents leader lines from crossing each other.
+
+**Process**:
+1. **List target elements** with their y-coordinates in the view
+2. **Sort by y-coordinate** (top to bottom)
+3. **Place annotations** in the margin in the same top-to-bottom order
+
+**Example** - Annotating a mobile view with 3 elements:
+
+| Target Element | Target Y | Annotation Y (margin) |
+|----------------|----------|----------------------|
+| Header | y=70 | y=100 (top) |
+| Form fields | y=200 | y=200 (middle) |
+| Submit button | y=400 | y=320 (bottom) |
+
+**Wrong** (causes crossing):
+```
+Margin          Mobile View
+┌─────┐         ┌─────────┐
+│ A3  │───┐  ┌──│ Target1 │  ← A3 points UP (crosses A1, A2)
+├─────┤   │  │  ├─────────┤
+│ A1  │───┼──┘  │ Target2 │  ← A1 crosses A3
+├─────┤   │     ├─────────┤
+│ A2  │───┴─────│ Target3 │
+└─────┘         └─────────┘
+```
+
+**Correct** (no crossing):
+```
+Margin          Mobile View
+┌─────┐         ┌─────────┐
+│ A1  │─────────│ Target1 │  ← Horizontal or slight angle
+├─────┤         ├─────────┤
+│ A2  │─────────│ Target2 │  ← Parallel lines
+├─────┤         ├─────────┤
+│ A3  │─────────│ Target3 │  ← No crossing
+└─────┘         └─────────┘
+```
+
+**Spacing guideline**: Space annotation boxes ~80-120px apart vertically in the margin.
+
 **Leader Line Coordinate Calculation**:
 
 Leader lines MUST precisely connect annotations to their target elements. Calculate exact coordinates:
